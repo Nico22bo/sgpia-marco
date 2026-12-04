@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+title: "SGPIA — Sistema de Gobernanza Psicosocial de Inteligencia Artificial para Administración Local"
+version: "1.0"
+date-released: "2026-12-04"
+license: "CC-BY-SA-4.0"
+url: "https://sgpia.cat"
+repository-code: "https://github.com/Nico22bo/sgpia-marco"
+type: dataset
+authors:
+  - family-names: "Albín"
+    given-names: "Nicolás"
+    affiliation: "SGPIA (sgpia.cat)"
+keywords:
+  - "AI Act"
+  - "gobernanza de IA"
+  - "psicosocial"
+  - "administración local"
+  - "ayuntamientos"
+  - "ISO 45003"
+  - "PSQ-CAT"
+  - "ISTAS-21"
+  - "Reglamento UE 2024/1689"
+abstract: >-
+  Marco documental y procedimental para la gobernanza responsable de
+  sistemas de inteligencia artificial en administraciones públicas locales
+  pequeñas y medianas, con énfasis en la evaluación del impacto psicosocial
+  sobre trabajadores y ciudadanía. Alineado con el Reglamento (UE) 2024/1689
+  (AI Act), UNE-ISO 42001:2023, UNE-ISO 23894:2023, UNE-ISO 45003:2021 y las
+  adaptaciones catalana (PSQ-CAT) y castellana (ISTAS-21) del cuestionario
+  CoPsoQ.
